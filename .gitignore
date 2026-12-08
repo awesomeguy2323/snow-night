@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+bg/
+cache/
+out/
+audio/
+preview/
+samples/*
+!samples/README.md
